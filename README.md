@@ -115,12 +115,6 @@ Computer Engineering graduate passionate about turning ideas into scalable, high
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/biniambeza">
-    <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biniambeza&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=6" alt="Top Languages" />
-  </a>
-</p>
-
 ---
 
 ### 🌐 Connect With Me
