@@ -19,7 +19,7 @@
 
 Computer Engineering graduate passionate about turning ideas into scalable, high-performance web applications and ERP solutions. Specialized in **React / Next.js** on the frontend, **Node.js / PostgreSQL / MongoDB** on the backend, and **Odoo ERP** workflows.
 
-- 🎓 **Education:** B.Sc. Computer Engineering — Bahir Dar University (2022–2026)
+- 🎓 **Education:** B.Sc. Computer Engineering — Bahir Dar University
 - 🏆 **Award:** 1st Place — **Best Project of the Year Award** (June 2026) for *BahirLink*
 - 💼 **Focus:** Full-stack architecture, real-time systems, and custom ERP development
 - 💬 **Ask me about:** React, Node.js, Express, PostgreSQL, MongoDB & Odoo ERP
