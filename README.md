@@ -36,7 +36,7 @@ Computer Engineering graduate (B.Sc., Bahir Dar University) building scalable we
 - **Odoo ERP Developer** (Self-directed, Aug 2026 – Present): custom modules, business models, workflow automation
 - **Full-Stack Developer Intern, Progree**: PostgreSQL optimization, end-to-end features
 - **Full-Stack Web Intern, Elevvo Pathways** (Jul – Aug 2026): agile full-stack delivery
-- **Web Developer Intern, Ethio-Afric Tech Solutions** (Apr – Aug 2025): React UIs and REST APIs
+- **Fullstack Engineer, Ethio-Afric Tech Solutions** (Mar – Sep 2025)
 
 ---
 
