@@ -38,16 +38,6 @@ Computer Engineering graduate (B.Sc., Bahir Dar University) building scalable we
 
 ---
 
-### Experience
-
-- **Full Stack Engineer, Rago Software Solutions** (Jul 2026 – Present): building [exploreethiopia.travel](https://exploreethiopia.travel/)
-- **Odoo ERP Developer** (Self-directed, Aug 2026 – Present): custom modules, business models, workflow automation
-- **Full-Stack Developer Intern, Progree**: PostgreSQL optimization, end-to-end features
-- **Full-Stack Web Intern, Elevvo Pathways** (Jul – Aug 2026): agile full-stack delivery
-- **Fullstack Engineer, Ethio-Afric Tech Solutions** (Mar – Sep 2025)
-
----
-
 ### Tech Stack
 
 **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
