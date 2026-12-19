@@ -18,6 +18,13 @@ Computer Engineering graduate (B.Sc., Bahir Dar University) building scalable we
 
 ---
 
+### Currently
+
+- 💼 Full Stack Engineer at **Rago Software Solutions**
+- 🌍 Working on [exploreethiopia.travel](https://exploreethiopia.travel/)
+
+---
+
 ### Featured Projects
 
 - 🏆 **BahirLink**: Unified emergency and public service platform with real-time alerts and live communication.
@@ -33,6 +40,7 @@ Computer Engineering graduate (B.Sc., Bahir Dar University) building scalable we
 
 ### Experience
 
+- **Full Stack Engineer, Rago Software Solutions** (Jul 2026 – Present): building [exploreethiopia.travel](https://exploreethiopia.travel/)
 - **Odoo ERP Developer** (Self-directed, Aug 2026 – Present): custom modules, business models, workflow automation
 - **Full-Stack Developer Intern, Progree**: PostgreSQL optimization, end-to-end features
 - **Full-Stack Web Intern, Elevvo Pathways** (Jul – Aug 2026): agile full-stack delivery
