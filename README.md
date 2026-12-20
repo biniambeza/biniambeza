@@ -18,13 +18,6 @@ Computer Engineering graduate (B.Sc., Bahir Dar University) building scalable we
 
 ---
 
-### Currently
-
-- 💼 Full Stack Engineer at **Rago Software Solutions**
-- 🌍 Working on [exploreethiopia.travel](https://exploreethiopia.travel/)
-
----
-
 ### Featured Projects
 
 - 🏆 **BahirLink**: Unified emergency and public service platform with real-time alerts and live communication.
